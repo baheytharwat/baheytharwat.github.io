@@ -109,6 +109,56 @@
 
 
 /*
+   Publications
+   ========================================================================== */
+
+.pub__authors {
+  margin: 0.15em 0 0.2em;
+  font-size: $type-size-6;
+  color: var(--global-text-color);
+}
+
+.pub__venue {
+  margin: 0 0 0.45em;
+  font-size: $type-size-6;
+  color: var(--global-text-color-light);
+}
+
+.pub__award {
+  font-weight: 600;
+  color: var(--global-base-color);
+}
+
+.pub__links {
+  margin: 0.35em 0 1.4em;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45em;
+}
+
+.pub__link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25em;
+  padding: 0.22em 0.65em;
+  font-size: $type-size-7;
+  font-weight: 600;
+  text-decoration: none !important;
+  color: var(--global-text-color) !important;
+  background-color: transparent;
+  border: 1px solid var(--global-dark-border-color);
+  border-radius: $border-radius;
+  transition: $global-transition;
+
+  &:hover {
+    color: #fff !important;
+    background-color: var(--global-base-color);
+    border-color: var(--global-base-color);
+  }
+}
+
+
+/*
    Grid view
    ========================================================================== */
 

@@ -36,6 +36,18 @@ layout: default
         
         {% if page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
+        {% elsif page.collection == 'publications' %}
+          {% if page.authors %}
+            <p class="pub__authors">{{ page.authors | markdownify | remove: '<p>' | remove: '</p>' }}</p>
+          {% endif %}
+          {% if page.venue %}
+            <p class="pub__venue">
+              <i>{{ page.venue }}</i>
+              {% if page.award %}
+                &nbsp;&middot;&nbsp;<span class="pub__award">🏆 {{ page.award }}</span>
+              {% endif %}
+            </p>
+          {% endif %}
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}
@@ -47,30 +59,41 @@ layout: default
       <section class="page__content" itemprop="text">
         {{ content }}
 
-        {% if page.citation and page.paperurl and page.slidesurl and page.bibtexurl %}
-          <p style="font-size: smaller">Recommended citation: {{ page.citation }}<br /><a href="{{ page.paperurl }}">Download Paper</a> | <a href="{{ page.slidesurl }}">Download Slides</a> | <a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
+        {% if page.collection == 'publications' %}
+          <p class="pub__links">
+            {% if page.paperurl %}<a class="pub__link-btn" href="{{ page.paperurl }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-file-alt" aria-hidden="true"></i> Paper</a>{% endif %}
+            {% if page.projecturl %}<a class="pub__link-btn" href="{{ page.projecturl }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-globe" aria-hidden="true"></i> Project</a>{% endif %}
+            {% if page.codeurl %}<a class="pub__link-btn" href="{{ page.codeurl }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-fw fa-github" aria-hidden="true"></i> Code</a>{% endif %}
+            {% if page.slidesurl %}<a class="pub__link-btn" href="{{ page.slidesurl }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-file-powerpoint" aria-hidden="true"></i> Slides</a>{% endif %}
+            {% if page.bibtexurl %}<a class="pub__link-btn" href="{{ page.bibtexurl }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-quote-right" aria-hidden="true"></i> BibTeX</a>{% endif %}
+          </p>
+          {% if page.citation %}
+            <p style="font-size: smaller"><strong>Citation:</strong> {{ page.citation }}</p>
+          {% endif %}
+        {% elsif page.citation and page.paperurl and page.slidesurl and page.bibtexurl %}
+          <p style="font-size: smaller">Recommended citation: {{ page.citation }}<br /><a href="{{ page.paperurl }}" target="_blank" rel="noopener noreferrer">Download Paper</a> | <a href="{{ page.slidesurl }}" target="_blank" rel="noopener noreferrer">Download Slides</a> | <a href="{{ page.bibtexurl }}" target="_blank" rel="noopener noreferrer">Download Bibtex</a></p>
         {% elsif page.citation and page.paperurl and page.slidesurl %}
-          <p style="font-size: smaller">Recommended citation: {{ page.citation }}<br /><a href="{{ page.paperurl }}">Download Paper</a> | <a href="{{ page.slidesurl }}">Download Slides</a></p>
+          <p style="font-size: smaller">Recommended citation: {{ page.citation }}<br /><a href="{{ page.paperurl }}" target="_blank" rel="noopener noreferrer">Download Paper</a> | <a href="{{ page.slidesurl }}" target="_blank" rel="noopener noreferrer">Download Slides</a></p>
         {% elsif page.citation and page.paperurl and page.bibtexurl %}
-          <p style="font-size: smaller">Recommended citation: {{ page.citation }}<br /><a href="{{ page.paperurl }}">Download Paper</a> | <a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
+          <p style="font-size: smaller">Recommended citation: {{ page.citation }}<br /><a href="{{ page.paperurl }}" target="_blank" rel="noopener noreferrer">Download Paper</a> | <a href="{{ page.bibtexurl }}" target="_blank" rel="noopener noreferrer">Download Bibtex</a></p>
         {% elsif page.citation and page.paperurl %}
-          <p style="font-size: smaller">Recommended citation: {{ page.citation }}<br /><a href="{{ page.paperurl }}">Download Paper</a></p>
+          <p style="font-size: smaller">Recommended citation: {{ page.citation }}<br /><a href="{{ page.paperurl }}" target="_blank" rel="noopener noreferrer">Download Paper</a></p>
         {% elsif page.citation and page.slidesurl and page.bibtexurl %}
-          <p style="font-size: smaller">Recommended citation: {{ page.citation }}<br /><a href="{{ page.slidesurl }}">Download Slides</a> | <a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
+          <p style="font-size: smaller">Recommended citation: {{ page.citation }}<br /><a href="{{ page.slidesurl }}" target="_blank" rel="noopener noreferrer">Download Slides</a> | <a href="{{ page.bibtexurl }}" target="_blank" rel="noopener noreferrer">Download Bibtex</a></p>
         {% elsif page.citation and page.slidesurl %}
-          <p style="font-size: smaller">Recommended citation: {{ page.citation }}<br /><a href="{{ page.slidesurl }}">Download Slides</a></p>
+          <p style="font-size: smaller">Recommended citation: {{ page.citation }}<br /><a href="{{ page.slidesurl }}" target="_blank" rel="noopener noreferrer">Download Slides</a></p>
         {% elsif page.slidesurl and page.bibtexurl %}
-          <p style="font-size: smaller"><a href="{{ page.slidesurl }}">Download Slides</a> | <a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
+          <p style="font-size: smaller"><a href="{{ page.slidesurl }}" target="_blank" rel="noopener noreferrer">Download Slides</a> | <a href="{{ page.bibtexurl }}" target="_blank" rel="noopener noreferrer">Download Bibtex</a></p>
         {% elsif page.paperurl and page.bibtexurl %}
-          <p style="font-size: smaller"><a href="{{ page.paperurl }}">Download Paper</a> | <a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
+          <p style="font-size: smaller"><a href="{{ page.paperurl }}" target="_blank" rel="noopener noreferrer">Download Paper</a> | <a href="{{ page.bibtexurl }}" target="_blank" rel="noopener noreferrer">Download Bibtex</a></p>
         {% elsif page.citation and page.bibtexurl %}
-          <p style="font-size: smaller">Recommended citation: {{ page.citation }}<br /><a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
+          <p style="font-size: smaller">Recommended citation: {{ page.citation }}<br /><a href="{{ page.bibtexurl }}" target="_blank" rel="noopener noreferrer">Download Bibtex</a></p>
         {% elsif page.citation %}
           <p style="font-size: smaller">Recommended citation: {{ page.citation }}</p>
         {% elsif page.slidesurl %}
-          <p style="font-size: smaller"><a href="{{ page.slidesurl }}">Download Slides</a></p>
+          <p style="font-size: smaller"><a href="{{ page.slidesurl }}" target="_blank" rel="noopener noreferrer">Download Slides</a></p>
         {% elsif page.bibtexurl %}
-          <p style="font-size: smaller"><a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
+          <p style="font-size: smaller"><a href="{{ page.bibtexurl }}" target="_blank" rel="noopener noreferrer">Download Bibtex</a></p>
         {% endif %}
 
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
