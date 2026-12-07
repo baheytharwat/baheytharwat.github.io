@@ -121,17 +121,19 @@
 .pub__venue {
   margin: 0 0 0.45em;
   font-size: $type-size-6;
-  color: var(--global-text-color-light);
+  font-weight: 500;
+  color: var(--global-base-color);
 }
 
 .pub__award {
-  font-weight: 600;
+  font-weight: 700;
   color: var(--global-base-color);
 }
 
 .pub__note {
   font-size: 0.9em;
-  color: var(--global-text-color-light);
+  color: var(--global-text-color);
+  opacity: 0.75;
 }
 
 .cv-pub-list {
