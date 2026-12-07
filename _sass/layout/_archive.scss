@@ -129,6 +129,20 @@
   color: var(--global-base-color);
 }
 
+.pub__note {
+  font-size: 0.9em;
+  color: var(--global-text-color-light);
+}
+
+.cv-pub-list {
+  padding-left: 1.2em;
+}
+
+.cv-pub-item {
+  margin-bottom: 0.85em;
+  line-height: 1.45;
+}
+
 .pub__links {
   margin: 0.35em 0 1.4em;
   display: flex;
