@@ -47,34 +47,12 @@ redirect_from:
   * Developed perception models for detection, tracking, trajectory prediction, and segmentation, deploying real-time on-device models for collision warning and driver monitoring alongside cloud pipelines.
   * Built a fleet-scale data engine using self-supervised and human-in-the-loop active learning to detect and curate rare objects (e.g., emergency vehicles) for autonomous driving.
 
-* **Simulation Intern**, Brightskies — Alexandria, Egypt *(Jun 2020 – Oct 2020)*
-  * Built a real-to-sim pipeline using camera and LiDAR perception models to extract road topology (lanes, width, junctions) from real-world data and export OpenDRIVE maps for CARLA simulation environments.
-
-* **Perception Intern**, Autotronics Research Lab — Cairo, Egypt *(May 2020 – Aug 2020)*
-  * Trained a custom YOLO object detector, implemented multi-object tracking (SORT, DeepSORT) using motion and appearance cues, and optimized inference speed by 40% via TensorRT quantization.
-
-* **Student Robotics Engineer**, MIA Robotics — Alexandria, Egypt *(Sep 2018 – May 2020)*
-  * Contributed to an underwater vision system estimating objects’ shape and length for the MATE ROV competition.
-  * Led a 10-student team developing autonomous UGV software for the Minesweepers competition, implementing ROS-based localization and control modules using a Kalman filter, IMU, and odometry.
-
-## Selected Projects
-
-* **Diffusion World Model** — Developed an interactive neural driving simulator using the DIAMOND diffusion world model trained on real-world comma.ai driving data, enabling autonomous driving policy training in imagination.
-* **LLM-Based Robot Navigation** — Evaluated state-of-the-art LLMs (GPT-4o mini, Llama 3, Phi-3) within the NavGPT framework for zero-shot Vision-and-Language Navigation (VLN) and high-level spatial planning on the Room-to-Room (R2R) benchmark.
-* **End-to-End Imitation Learning** — Implemented an end-to-end imitation learning model predicting lane-keeping trajectory waypoints from real-world driving data on the comma.ai dataset.
-
 ## Honors & Awards
 
 * **Best Poster Award, ISST 2026** *(Oct 2026)* — Awarded for the paper *Dream to Remember*
 * **Academic Excellence Award, MBZUAI** *(May 2026)* — Highest GPA and thesis recognition in the MSc cohort
 * **MSc Scholarship, MBZUAI** *(Aug 2024)* — Selective merit scholarship (2.5% acceptance rate)
 * **MATE ROV Competition, MIA Robotics** *(Apr 2019)* — 1st place regionally (Egypt), 7th internationally (USA), and *Best Programming and Image Processing Award* in underwater robotics
-
-## Academic Service
-
-* **Reviewer**: ICLR 2027, CoRL 2026, ICRA 2026
-* **Teaching**: Co-organizer, Robot Learning Seminar, University of Freiburg (Winter 2026)
-* **Mentoring**: Co-mentoring two MSc students at the Robot Learning Lab, University of Freiburg
 
 ## Technical Skills
 
