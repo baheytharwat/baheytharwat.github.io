@@ -11,12 +11,12 @@ redirect_from:
 
 ## Education
 
-* **Ph.D. Student in Computer Science**, University of Freiburg *(Jun 2026 – Present)*
-  * [Robot Learning Lab](https://rl.uni-freiburg.de/) (ELLIS PhD Program) — Advisor: [Prof. Dr. Abhinav Valada](https://rl.uni-freiburg.de/people/valada)
+* **Ph.D. in Computer Science**, University of Freiburg — Freiburg, Germany *(Jun 2026 – Present)*
+  * **Lab**: [Robot Learning Lab](https://rl.uni-freiburg.de/) · **Advisor**: [Prof. Dr. Abhinav Valada](https://rl.uni-freiburg.de/people/valada)
   * **Research Interests**: Generalist Robot Policies, World Models, Continual Learning
 
 * **M.Sc. in Computer Vision**, [MBZUAI](https://mbzuai.ac.ae/) — Abu Dhabi, UAE *(Aug 2024 – May 2026)*
-  * Advisor: [Prof. Ian Reid](https://mbzuai.ac.ae/academics/faculty-directory/ian-reid)
+  * **Advisor**: [Prof. Ian Reid](https://mbzuai.ac.ae/academics/faculty-directory/ian-reid)
   * **GPA**: 3.95/4.0 (Highest in cohort)
   * **Thesis**: *Robot Learning Through World Models*
 
@@ -38,7 +38,7 @@ redirect_from:
   * Conducted research in the Visual Recognition Group under Prof. Giorgos Tolias on adapting Multimodal Large Language Models (MLLMs) such as Qwen-VL and InternVL for large-scale instance-level image retrieval.
   * Introduced MLLM indexing and retrieval methods, resulting in a first-author paper at CVPR Findings 2026.
 
-* **Deep Learning Engineer**, [Valeo](https://www.valeo.com/) — Cairo, Egypt *(Jun 2023 – Aug 2024)*
+* **Deep Learning Engineer**, Valeo — Cairo, Egypt *(Jun 2023 – Aug 2024)*
   * Developed multi-camera, multi-task perception models for Bird’s-Eye-View (BEV) detection and segmentation targeting production ADAS systems for major automotive OEMs, including BMW.
   * Built experimentation, evaluation, and monitoring pipelines for training and deployment workflows.
   * Analyzed and visualized large-scale driving datasets to diagnose failure modes and long-tail data gaps.

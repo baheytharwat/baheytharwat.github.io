@@ -5,7 +5,7 @@ category: preprints
 permalink: /publication/2026-10-01-dream-to-remember
 date: 2026-10-01
 authors: "**Bahey Tharwat**<sup>*</sup>, Iman Nematollahi<sup>*</sup>, Marvin Alles, Xingyuan Zhang, Akshay L. Chandra, Abhinav Valada <span class='pub__note'>(* equal contribution)</span>"
-venue: "Preprint · CoRL 2026 Workshop (Do Robots Need World Models?)"
+venue: "arXiv Preprint, 2026"
 award: "Best Poster Award, ISST 2026"
 paperurl: "https://arxiv.org/abs/2610.13816"
 projecturl: "https://d2r.cs.uni-freiburg.de/"
