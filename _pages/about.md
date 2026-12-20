@@ -13,6 +13,7 @@ Previously, I completed my Master’s degree in Computer Vision at [MBZUAI](http
 
 ## News
 
+* **Dec 2026**: Our paper *[Dream to Remember](https://openreview.net/forum?id=WfjGMorGzm)* was accepted at **ICLR 2027** 🎉!
 * **Nov 2026**: Our paper *[Dream to Remember](https://arxiv.org/abs/2610.13816)* was accepted at the **CoRL 2026** workshop on *[Do Robots Need World Models?](https://do-robots-need-world-models.github.io/)*.
 * **Oct 2026**: *[Dream to Remember](https://arxiv.org/abs/2610.13816)* won the **Best Poster Award** 🏆 at the [International Symposium on Sensorimotor Transformation (ISST 2026)](https://uni-freiburg.de/brainlinks-braintools/from-sensation-to-action-highlights-from-isst-2026/#:~:text=Poster%20Prize%3A%20robots%20that%20%E2%80%9Cdream%E2%80%9D%20new%20behaviors).
 * **Oct 2026**: Our work *[Dream to Remember](https://arxiv.org/abs/2610.13816)* was [featured by Franka Robotics](https://www.linkedin.com/feed/update/urn:li:ugcPost:7516046092917039104/)!
